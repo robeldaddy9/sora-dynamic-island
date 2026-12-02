@@ -1,0 +1,34 @@
+# Required runtime components
+# Quickshell must include Wayland session-lock (ext-session-lock-v1) and PAM support.
+quickshell
+hyprland
+NetworkManager (nmcli)
+PipeWire + WirePlumber
+pactl (usually pulseaudio-utils)
+brightnessctl
+bluez
+upower
+python3
+cliphist
+wl-clipboard (wl-copy, wl-paste)
+hyprshot
+hyprpicker
+jq
+grim
+slurp
+libnotify (notify-send)
+
+# Common base utilities used by shell helpers
+bash
+coreutils
+findutils
+gawk
+grep
+sed
+procps-ng
+util-linux (flock)
+
+# Optional integrations
+hyprsunset
+hypridle
+hyprshutdown
